@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FundForward - Crowdfunding Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-slate-100 text-slate-800 font-inter">
+
+<div id="app-container"></div>
+
+<!-- QR Popup -->
+<div id="qr-popup" class="fixed inset-0 bg-black bg-opacity-50 hidden flex justify-center items-center z-50">
+    <div class="bg-white rounded-xl p-6 w-80 shadow-xl text-center relative">
+        <button onclick="closeQRPopup()" class="absolute right-3 top-3 text-slate-400 hover:text-slate-600">
+            <i data-lucide="x" width="18"></i>
+        </button>
+        <h2 class="text-xl font-bold text-indigo-600 mb-2">Scan to Donate</h2>
+        <p class="text-sm text-slate-600 mb-4">UPI Demo QR Code</p>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=fundforward@ybl&pn=FundForward&cu=INR" 
+        class="mx-auto border rounded-lg shadow-sm mb-4"/>
+        <button onclick="simulatePayment()" class="w-full bg-green-500 text-white p-2 rounded-lg font-semibold hover:bg-green-600">
+            I've Paid (Simulate)
+        </button>
+    </div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

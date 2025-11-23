@@ -1,0 +1,18 @@
+* {
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+.dark body { background: #0f172a; color: white; }
+.dark .bg-white { background: #1e293b !important; }
+.dark .text-slate-800,.dark .text-slate-700 { color: #f8fafc !important; }
+.dark .text-slate-600 { color: #cbd5e1 !important; }
+.dark .bg-slate-50 { background: #334155 !important; }
+.dark .border-slate-200 { border-color: #475569 !important; }
+
+@keyframes fade { from { opacity: 0; transform: translateY(10px);} to {opacity: 1; transform: translateY(0);} }
+.animate-fade { animation: fade .3s ease-out; }
+
+ol li:first-child {
+    background-color: #fde68a !important;
+    border-color: #fcd34d !important;
+}
